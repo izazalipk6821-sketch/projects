@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+
+   
+</head>
+<body>
+
+            <div><H1>ADMISSION REGISTRATION FORM</H1> </div>   
+            <dive><form method="POST" action="/submit_form" enctype="multipart/form-data"><br><br>  
+            <label>NAME:-</label>
+            <input type="text" ID="name" placeholder="type your first name here"><br><br>
+            <label> LAST NAME:-</label>
+            <input type="text" ID="name" placeholder="type your last name here"><br><br>
+            <label>FATHER NAME:-</label>
+            <input type="text" ID="name" placeholder="type your father name here"><BR><BR>
+            <label>CNIC NO:-</label>
+            <input type="text" id="cnic" name="cnic_no" placeholder="enter cnic number"><br><br>
+            <label>DATE OF BIRTH:-</label>
+            <input type="date" name="birthdy" placeholder="enter date of birth"><br><br>
+            <!-- gender dropdown -->
+            <label>GENDER:-</label>
+                 <select name="Gender" id="GENDER" >
+                    <option value=""disabled selected>Select Gender</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">female</option>
+                    <option value="Other">Other</option>
+                 </select>   <br><br>
+            <label>PHONE NO:-</label>
+            <input type="tel" id="phone" placeholder="enter your phone number here"><br><br>
+            <label>EMAIL:-</label>
+            <input type="email" id="email" placeholder="enter your email here"><br><br>
+            <!-- course dropdown -->
+            <label>COURSE:-</label> 
+                    <select name="course" >
+                        <option value="Web Development">Web Development</option>
+                        <option value="App Development">App Development</option>
+                        <option value="Graphic Designing">Graphic Designing</option>
+                        <option value="Digital Marketing">Digital Marketing</option>
+                    </select> <br><br>
+            <label for="adress"> ADDRESS:-</label>
+                    <textarea name="address" rows="3" cols="20" placeholder="write your address here" id="txt1"></textarea><br><br>
+            <label for="feedback"> FEEDBACK:-</label>
+                    <textarea name="feedback" rows="3" cols="20" placeholder="write your feedback here" id="txt2"></textarea><br><br>
+            <!-- city dropdown -->
+            <label for="city">CITY:-</label>
+                    <select name="city" >
+                        <option value=""disabled selected>Select city</option>
+                        <option value="Karachi">Karachi</option>
+                        <option value="Lahore">Lahore</option>
+                        <option value="Islamabad">Islamabad</option>
+                        <option value="Peshawar">Peshawar</option>
+                        <option value="Quetta">Quetta</option>
+                        <option value="Multan">Multan</option>
+                        <option value="Faisalabad">Faisalabad</option>
+                        <option value="mardan">MARDAN</option>
+                        <option value="sialkot">SIALKOT</option>
+                        <option value="gujranwala">GUJRANWALA</option>
+                        <option value="hyderabad">HYDERABAD</option>
+                        <option value="sukkur">SUKKUR</option>
+                        <option value="bahawalpur">BAHAWALPUR</option>
+                        <option value="rawalpindi">RAWALPINDI</option>
+                        <option value="quetta">QUETTA</option>
+                        <option value="abbotabad">ABBOTABAD</option>
+                        <option value="swat">SWAT</option>
+                        <option value="bannu">BANNU</option>
+                        <option value="d.g.khan">D.G.KHAN</option>
+                        <option value="sahiwal">SAHIWAL</option>
+                        <option value="okara">OKARA</option>
+                        <option value="jalalpur">JALALPUR</option>
+                        <option value="muzaffargarh">MUZAFFARGARH</option>
+                        <option value="charsada">CHARSADA</option>
+                        <option value="nowshera">NOWSHERA</option>
+                        <option value="chitral">CHITRAL</option>
+                        <option value="dadu">DADU</option>
+                        <option value="mirpur">MIRPUR</option>
+                        <option value="sargodha">SARGODHA</option>
+                        <option value="gawadar">GAWADAR</option>
+                        <option value="khanewal">KHANEWAL</option>
+                        <option value="jhang">JHANG</option>
+                        <option value="sheikhupura">SHEIKHUPURA</option>
+                        <option value="kasur">KASUR</option>
+                        <option value="mianwali">MIANWALI</option>
+                        <option value="attock">ATTOCK</option>
+                        <option value="daska">DASKA</option>
+                        <option value="sadiqabad">SADIQABAD</option>
+                        <option value="tando">TANDO</option>
+                        <option value="khanpur">KHANPUR</option>
+                        <option value="chichawatni">CHICHAWATNI</option>
+                        <option value="jhelum">JHELUM</option>
+                    </select> <br><br>
+                <!-- //country dropdown -->
+                    <label for="country">COUNTRY:-</label>
+                    <select name="country" id="country" >
+                        <option value=""disabled selected>select country</option>
+                        <option value="Pakistan">Pakistan</option>
+                        <option value="India">India</option>
+                        <option value="USA">USA</option>
+                        <option value="UK">UK</option>
+                        <option value="Canada">Canada</option>
+                        <option value="japan">JAPAN</option>
+                        <option value="turkey">TURKEY</option>
+                        <option value="BANGLADISH">BANGLADISH</option>
+                        <option value="iran">IRAN</option>
+                        <option value="africa">AFRICA</option>
+                        <option value="france">FRANCE</option>
+                        <option value="germany">GERMANY</option>
+                        <option value="swedan">SWEDAN</option>
+                        <option value="italy">ITALY</option>
+                        <option value="KSA">KSA</option>
+                        <option value="uae">UAE</option>
+                        <option value="korea">KOREA</option>
+                        <option value="CHINA">CHINA</option>
+                        <option value="russia">RUSSIA</option>
+                </select> <br><br>
+            <!-- hobbies checkboxes -->
+                <label for="hobbies">HOBBIES:-</label><br>
+                <input type="checkbox" id="hobby1" name="hobby" value="Reading">
+                <label for="hobby1"> Reading</label><br>
+                <input type="checkbox" id="hobby2" name="hobby" value="Traveling">
+                <label for="hobby2"> Traveling</label><br>
+                <input type="checkbox" id="hobby3" name="hobby" value="Gaming">
+                <label for="hobby3"> Gaming</label><br>
+                <input type="checkbox" id="hobby4" name="hobby" value="Cooking">
+                <label for="hobby4"> Cooking</label><br>
+                <input type="checkbox" id="hobby5" name="hobby" value="Sports">
+                <label for="hobby5"> Sports</label><br>
+                <input type="checkbox" id="hobby6" name="hobby" value="Music">
+                <label for="hobby6"> Music</label><br>
+                <input type="checkbox" id="hobby7" name="hobby" value="Art">
+                <label for="hobby7"> Art</label><br>
+                <input type="checkbox" id="hobby8" name="hobby" value="Dancing">
+                <label for="hobby8"> Dancing</label><br>
+                <input type="checkbox" id="hobby9" name="hobby" value="Photography">
+                <label for="hobby9"> Photography</label><br>
+                
+            <!-- //examination dropdown -->
+                <label for="examination">EXAMINATION:-</label>
+                    <select name="examination" > 
+                        <option value="" disabled selected>Choose examination</option>       
+                        <option value="Matriculation">Matriculation</option>
+                        <option value="Intermediate">Intermediate</option>
+                        <option value="Bachelor's">Bachelor's</option>
+                         <option value="M.Phil">M.Phil</option>
+                        <option value="PHD">PHD</option>
+                        <option value="Other">Other</option>    
+                    </select> <br><br>
+           <!-- qualification dropdown -->
+                    <label for="qualification">QUALIFICATION:-</label>
+                    <select name="qualification" >
+                        <option value="" disabled selected>Choose qualification</option>
+                        <option value="for hssc">SSC</option>
+                        <Option value="ssc">HSSC</Option>
+                        <option value="Matriculation">Matriculation</option>
+                        <option value="Intermediate">Intermediate</option>
+                        <option value="Bachelor's Degree">Bachelor's Degree</option>
+                        <option value="Master's Degree">Master's Degree</option>
+                        <option value="PHD degree">PHD DEGREE</option>
+                    </select> <br><br>
+         <!-- field for file upload dropdown -->
+                <label for="department">DEPARTMENTS:-</label>
+                    <select id="department" name="department"><br><br>
+                        <option value=""disabled selected>choose department</option>
+                        <option value="CS">COMPUTER SCIENCE</option>
+                        <option value="maths">MATHIMATHICS</option>
+                        <option value="phy">PHYSICS</option>
+                        <option value="chem">CHEMISTRY</option>
+                        <option value="zlgy">ZOOLOGY</option>
+                        <option value="micro">MICRO_BIOLOGY </option>
+                        <option value="datasce">STATISTICS</option>
+                        <option value="pharm">PHARMACY</option>
+                        <option value="mlt">MEDICAL & LAB</option>
+                        <option value="islam">ISLAMIYAT</option>
+                        <option value="DVM">ANIMAL SCIENCES</option>
+                        <option value="hpe">HPE</option>
+                        <option value="english">ENGLISH</option>
+                        <option value="urdu">URDU</option>
+                        <input type="file"></dive> </select><br>
+                <div><label for="password">PASSWORD:-</label>
+                <input type="password" id="password" placeholder="enter your password here"><br>
+                <label for="confirm password">CONFIRM PASSWORD:-</label>
+                <input type="password" id="confirm password" placeholder="re-enter your password here"></select></div> <br>
+                <div> <button type="submit">SUBMIT</button><br><br>   
+                        <button type="reset">RESET</button><br><br>
+                        <a href="login.html">Already have an account?</a><br>
+                        <a href="forgot.password.html">FORGOT PASSWORD?</a> <br>                   
+                        <a href="register.html">GO TO REGISTER PAGE</a><br>
+                        <a href="login.html">GO TO LOGIN PAGE</a><br>
+                        <a href="welcome.html">GO BACK TO HOME PAGE</a><br></div> 
+                        
+            </form>
+
+                            
+
+</body>
+</html>
+
+
+       
+
+    
+

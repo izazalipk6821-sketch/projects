@@ -1,0 +1,175 @@
+h1{
+    text-align: center;
+    color: blue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 40px;
+    font-weight: bold;
+    margin-top: 20px;
+
+}
+form{
+    border: 2px solid black;
+    padding: 20px;
+    margin: auto;
+    width: 50%;
+    background-color: lightgray;
+    border-radius: 10px;
+    
+}
+body{
+    background-color:coral;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    margin: 20px;
+    padding: 20px;
+
+}
+label{
+    font-weight: bold;
+    margin-right: 10px;
+    margin-top: 10px;
+    display: inline-block;
+    width: 150px;
+
+}
+input, select{
+    padding: 5px;
+    margin-bottom: 10px;
+    width: 60%;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    
+}
+button{
+    padding: 10px 20px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-right: 10px;
+
+}
+button:hover{
+    background-color: darkblue;
+}
+a{
+    color: blue;
+    text-decoration: none;
+    font-weight: bold;
+    padding-right: 10px;  
+}
+a:hover{
+    text-decoration: underline;
+}
+div{
+    margin-bottom: 15px;
+}
+textarea{
+    width: 60%;
+    height: 100px;
+    padding: 5px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+input[type="file"]{
+    border: none;
+    padding: 0;
+    width: auto;
+}
+button[type="submit"]{
+    background-color: blue;
+    text-align: center;
+    padding-right: 10px;
+}
+button[type="submit"]:hover{
+    background-color: green;
+}   
+button[type="reset"]:hover{
+    background-color: green;
+}
+button-container{
+    text-align: center;
+}   
+
+h1{
+    text-align: center;
+    color: blue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 40px;
+    font-weight: bold;
+    margin-top: 20px;
+
+}
+body{
+    background-color: coral;
+    margin: 0;
+    padding: 0;
+
+
+}
+div{
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    margin-top: 10px;
+
+
+}   
+form{
+    border: 2px solid blue;
+    padding: 20px;
+    width: 50%;
+    margin: 0 auto;
+    background-color: #09bfec;
+    border-radius: 10px;
+
+}
+label{
+    display: inline-block;
+    width: 150px;
+    text-align: left;
+    margin-right: 10px;
+    font-weight: bold;
+
+}
+input[type="text"], input[type="email"], input[type="password"], select{
+    width: 60%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #f17171;
+    border-radius: 4px;
+    text-align: left;
+    animation: blink 1s step-start 0s infinite;
+
+    
+}
+
+button{
+    padding: 10px 20px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border: radius 10px;
+    cursor: pointer;
+
+
+}
+button:hover{
+    background-color: darkblue;
+    
+}   
+a{
+    color: blue;
+    text-decoration: none;
+    margin-top: 10px;
+    display: inline-block;
+    transition-delay: 0.5s;
+
+}
+a:hover{
+    text-decoration: underline;
+
+}
